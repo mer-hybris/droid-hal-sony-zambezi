@@ -24,3 +24,7 @@
 	path = hybris/selinux_stubs
 	url = https://github.com/mer-hybris/android_external_selinux_stubs
 	branch = hybris-20.0
+[submodule "vendor/halium/hardware"]
+	path = vendor/halium/hardware
+	url = https://github.com/sailfishos-mirror/android_vendor_halium_hardware.git
+	branch = halium-14.0

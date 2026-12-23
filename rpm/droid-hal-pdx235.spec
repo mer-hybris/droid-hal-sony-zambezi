@@ -1,5 +1,7 @@
 %define device pdx235
 
+%define hadk_make_target hybris-hal audio.hidl_compat.default
+
 %define lunch_device aosp_xqdc54-ap2a-user; cd kernel/sony/msm-5.4/common-kernel; ./build-kernels-clang.sh -d %{device} -O ../../../../out/target/product/%{device}/obj/kernel; cp dtbo-%{device}.img ../../../../out/target/product/%{device}/dtbo.img; cd -
 
 %include rpm/droid-hal-common.inc
